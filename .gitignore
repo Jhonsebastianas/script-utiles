@@ -1,0 +1,83 @@
+# ============================================
+# 🧠 PROYECTO: Transcriptor de Video a Texto
+# ============================================
+
+# Archivos de transcripción generados
+/transcripciones/
+transcripcion_*.txt
+*.txt
+
+# Archivos temporales de audio/video
+temp_*
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# ============================================
+# 🐍 PYTHON
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Logs y cachés
+*.log
+*.out
+*.err
+.DS_Store
+.cache/
+*.pytest_cache/
+*.mypy_cache/
+*.ruff_cache/
+
+# ============================================
+# 🧩 DEPENDENCIAS Y BUILDS
+# ============================================
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+*.manifest
+*.spec
+
+# ============================================
+# 🧰 EDITORES Y SISTEMAS
+# ============================================
+# VS Code
+.vscode/
+
+# PyCharm / JetBrains
+.idea/
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# ============================================
+# ⚙️ STREAMLIT
+# ============================================
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+# ============================================
+# 🧾 BACKUPS Y OTROS
+# ============================================
+*.bak
+*.tmp
+*.swp
