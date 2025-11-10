@@ -1,0 +1,1 @@
+# Script funcionales por funcionalidad.
